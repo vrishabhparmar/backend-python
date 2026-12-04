@@ -14,7 +14,7 @@ class CheckPrime:
 
 class TestCheckPrime(unittest.TestCase):
     def test_checkprime(self):
-        solution = Solution()
+        solution = CheckPrime()
         self.assertEqual(solution.check_prime(2), False)
 
 """
